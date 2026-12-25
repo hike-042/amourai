@@ -278,7 +278,7 @@
   <!-- RIGHT — AMOURAI -->
   <div class="avatar-slot right" id="slotRight">
     <div class="av-wrap">
-      <img src="/static/avatar.png" class="av-img" id="imgRight" onerror="this.style.display='none'"/>
+      <img src="/static/avatar.webp" class="av-img" id="imgRight" onerror="this.style.display='none'"/>
       <svg class="mouth-overlay" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg">
         <ellipse id="mouthOpenRight"  cx="30" cy="20" rx="14" ry="0" fill="#1a0a0f"/>
         <ellipse id="mouthTeethRight" cx="30" cy="19" rx="11" ry="0" fill="white"/>
@@ -670,10 +670,10 @@
     const imgRight = document.getElementById('imgRight');
     const label    = document.getElementById('rightLabel');
     if (currentCategory==='mom') {
-      imgRight.src='/static/avatar_female.png';
-      imgRight.onerror=()=>{imgRight.src='/static/avatar.png';};
+      imgRight.src='/static/avatar_female.webp';
+      imgRight.onerror=()=>{imgRight.src='/static/avatar.webp';};
       label.textContent='AMOURAI 👩';
-    } else { imgRight.src='/static/avatar.png'; label.textContent='AMOURAI'; }
+    } else { imgRight.src='/static/avatar.webp'; label.textContent='AMOURAI'; }
   }
 
   // ===== AGENT 17: THEME =====
